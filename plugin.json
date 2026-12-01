@@ -1,0 +1,18 @@
+{
+  "name": "build-ios-apps",
+  "displayName": "Build iOS Apps",
+  "version": "0.1.2",
+  "description": "Build, preview, profile, and debug iOS and SwiftUI apps with App Intents, Liquid Glass, Simulator browser mirroring, ETTrace/xctrace profiling, memgraph leak analysis, and XcodeBuildMCP.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Build, launch, and inspect the current iOS app on Simulator with XcodeBuildMCP",
+    "Design SwiftUI views, App Intents, or iOS 26+ Liquid Glass components for this app",
+    "Audit SwiftUI performance, profile CPU stacks, or capture a Simulator memgraph for leaks"
+  ],
+  "author": {
+    "name": "OpenAI (adapted natively for Google Antigravity)",
+    "url": "https://github.com/openai/plugins/tree/main/plugins/build-ios-apps"
+  },
+  "homepage": "https://github.com/openai/plugins/tree/main/plugins/build-ios-apps",
+  "repository": "https://github.com/openai/plugins"
+}

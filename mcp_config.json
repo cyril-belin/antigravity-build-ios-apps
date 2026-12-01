@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "xcodebuildmcp": {
+      "command": "/bin/sh",
+      "args": [
+        "-c",
+        "exec \"${PLUGIN_ROOT:-$HOME/.gemini/config/plugins/build-ios-apps}/scripts/run-xcodebuildmcp.sh\""
+      ],
+      "env": {
+        "XCODEBUILDMCP_ENABLED_WORKFLOWS": "simulator,simulator-management,ui-automation,debugging,swift-package,project-scaffolding,device,xcode-ide"
+      }
+    }
+  }
+}

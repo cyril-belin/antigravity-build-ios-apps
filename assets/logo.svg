@@ -1,0 +1,90 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Main Apple Developer Cobalt / Ocean Gradient -->
+    <linearGradient id="squircleBg" x1="64" y1="48" x2="448" y2="464" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B3B75"/>
+      <stop offset="52%" stop-color="#0A66E8"/>
+      <stop offset="100%" stop-color="#22A7FF"/>
+    </linearGradient>
+
+    <!-- Subtle radial top-left Liquid Glass sheen -->
+    <radialGradient id="glassSheen" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 110) rotate(42) scale(360 320)">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Specular rim stroke gradient -->
+    <linearGradient id="rimStroke" x1="88" y1="56" x2="424" y2="456" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="35%" stop-color="#BAE6FD" stop-opacity="0.28"/>
+      <stop offset="70%" stop-color="#0C4A6E" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Frosted phone glass fill -->
+    <linearGradient id="phoneBody" x1="168" y1="102" x2="344" y2="412" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.26"/>
+    </linearGradient>
+
+    <!-- Inner screen dark glass -->
+    <linearGradient id="screenFill" x1="184" y1="148" x2="328" y2="338" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A192F" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0F294A" stop-opacity="0.52"/>
+    </linearGradient>
+
+    <!-- Swift-inspired vibrant coral-orange accent -->
+    <linearGradient id="swiftAccent" x1="295" y1="110" x2="392" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB340"/>
+      <stop offset="55%" stop-color="#FF6B2C"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+
+    <!-- Slash / code highlight -->
+    <linearGradient id="codeSlash" x1="244" y1="192" x2="268" y2="282" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+
+    <!-- Pill bar gradient -->
+    <linearGradient id="pillCyan" x1="186" y1="354" x2="280" y2="354" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Squircle container with ~10% transparent margin baked in (48..464) -->
+  <rect x="48" y="48" width="416" height="416" rx="100" fill="url(#squircleBg)"/>
+  <rect x="48" y="48" width="416" height="416" rx="100" fill="url(#glassSheen)"/>
+  <rect x="52" y="52" width="408" height="408" rx="96" stroke="url(#rimStroke)" stroke-width="8"/>
+
+  <!-- Minimalist iPhone Liquid Glass frame -->
+  <rect x="150" y="96" width="212" height="320" rx="54" fill="url(#phoneBody)" stroke="#FFFFFF" stroke-opacity="0.58" stroke-width="10"/>
+
+  <!-- Dynamic Island -->
+  <rect x="214" y="120" width="84" height="16" rx="8" fill="#0A192F" fill-opacity="0.68"/>
+  <circle cx="282" cy="128" r="3.5" fill="#38BDF8" fill-opacity="0.85"/>
+
+  <!-- Code / Preview glass viewport inside iPhone -->
+  <rect x="176" y="156" width="160" height="156" rx="34" fill="url(#screenFill)" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="5"/>
+
+  <!-- Crisp < / > code glyphs -->
+  <path d="M226 206L198 234L226 262" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M286 206L314 234L286 262" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M245 270L267 198" stroke="url(#codeSlash)" stroke-width="15" stroke-linecap="round"/>
+
+  <!-- Bottom UI preview bars inside iPhone -->
+  <rect x="180" y="330" width="152" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.88"/>
+  <rect x="180" y="364" width="102" height="18" rx="9" fill="url(#pillCyan)"/>
+  <rect x="294" y="364" width="38" height="18" rx="9" fill="#FF8A3D"/>
+
+  <!-- Home indicator -->
+  <rect x="224" y="396" width="64" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.55"/>
+
+  <!-- Vibrant Swift-inspired Liquid Glass Spark Badge (top-right) -->
+  <circle cx="358" cy="136" r="46" fill="url(#swiftAccent)" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="7"/>
+  <!-- Stylized geometric Swift wing / spark -->
+  <path d="M336 146C348 148 364 143 375 130C369 144 358 153 343 155C356 160 374 156 383 142C379 162 361 170 342 163C336 160 332 154 336 146Z" fill="#FFFFFF"/>
+  <path d="M342 126C352 132 362 134 371 128C364 123 356 119 348 117C353 122 355 126 342 126Z" fill="#FFFFFF" fill-opacity="0.92"/>
+</svg>
