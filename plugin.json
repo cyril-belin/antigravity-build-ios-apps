@@ -10,9 +10,9 @@
     "Audit SwiftUI performance, profile CPU stacks, or capture a Simulator memgraph for leaks"
   ],
   "author": {
-    "name": "OpenAI (adapted natively for Google Antigravity)",
-    "url": "https://github.com/openai/plugins/tree/main/plugins/build-ios-apps"
+    "name": "Cyril Belin (adapted from OpenAI build-ios-apps, MIT)",
+    "url": "https://github.com/cyril-belin"
   },
-  "homepage": "https://github.com/openai/plugins/tree/main/plugins/build-ios-apps",
-  "repository": "https://github.com/openai/plugins"
+  "homepage": "https://github.com/cyril-belin/antigravity-build-ios-apps",
+  "repository": "https://github.com/cyril-belin/antigravity-build-ios-apps"
 }

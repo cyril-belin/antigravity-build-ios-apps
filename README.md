@@ -14,12 +14,12 @@ Equips Antigravity with a complete, reusable iOS & SwiftUI engineering suite acr
 
 ### Option 1 — Antigravity CLI (`agy`) *(Recommended)*
 ```bash
-agy plugin install https://github.com/<your-username>/antigravity-build-ios-apps
+agy plugin install https://github.com/cyril-belin/antigravity-build-ios-apps
 ```
 
 ### Option 2 — Direct Global Install (`git clone`)
 ```bash
-git clone https://github.com/<your-username>/antigravity-build-ios-apps.git \
+git clone https://github.com/cyril-belin/antigravity-build-ios-apps.git \
   ~/.gemini/config/plugins/build-ios-apps
 ```
 
